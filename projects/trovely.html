@@ -6,9 +6,17 @@
     <title>Trovely 사례 | 강주현 포트폴리오</title>
     <meta
       name="description"
-      content="인스타그램과 유튜브 게시물을 저장하고 검색하는 서비스 Trovely에서 문제를 다시 정하고 측정해 판단한 사례 3가지"
+      content="인스타그램과 유튜브 게시물을 저장하고 검색하는 서비스 Trovely에서 문제를 다시 정하고 측정해 판단한 사례 5가지"
     />
     <link rel="canonical" href="https://jjub0217.github.io/J-portfolio/projects/trovely.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="강주현의 포트폴리오" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="Trovely 사례 | 강주현 포트폴리오" />
+    <meta property="og:description" content="인스타그램과 유튜브 게시물을 저장하고 검색하는 서비스 Trovely에서 문제를 다시 정하고 측정해 판단한 사례 5가지" />
+    <meta property="og:url" content="https://jjub0217.github.io/J-portfolio/projects/trovely.html" />
+    <meta property="og:image" content="https://jjub0217.github.io/J-portfolio/assets/images/og-image.jpg" />
+    <meta property="og:image:alt" content="포트폴리오 미리보기 이미지" />
     <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon" sizes="16x16" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <link rel="stylesheet" href="../assets/css/case-study.css" />
@@ -271,7 +279,7 @@
         </div>
         <figure class="case_hero_shot">
           <img src="../assets/images/trovely/stack.jpg" alt="Trovely 휴대폰 화면 3장: 앞에서부터 메인 목록, 게시물 상세, 게시물 추가 화면 (데모 데이터)" width="1000" height="1087" />
-          <figcaption class="case_period"><span class="case_period_label">기간</span> 개발 2026. 03 ~ 2026. 06, 개인 프로젝트</figcaption>
+          <figcaption class="case_period"><span class="case_period_label">기간</span> 개발 2026. 03 ~ 현재, 개인 프로젝트</figcaption>
         </figure>
         </div>
       </section>
@@ -284,19 +292,19 @@
             <div class="case_info_item">
               <dt>개요</dt>
               <dd>
-                <p>인스타그램과 유튜브에서 다시 보고 싶은 게시물을 카테고리, 태그, 메모, 후기와 함께 저장하고 검색하는 서비스입니다. 인스타그램의 저장 기능은 컬렉션 이름으로만 나뉘어 저장한 글 안에서 검색할 수 없는 게 답답해서, 직접 기획하고 혼자 만들어 배포했습니다.</p>
+                <p>인스타그램과 유튜브에서 다시 보고 싶은 게시물을 카테고리, 태그, 메모, 후기와 함께 저장하고 검색하는 서비스입니다. 인스타그램의 저장 기능은 컬렉션 이름으로만 나뉘어 저장한 글 안에서 검색할 수 없는 게 답답해서, 직접 기획하고 혼자 만들어 배포했습니다. 이후 의미 기반 검색(벡터 검색)과 AI 답변(RAG)을 더해 운영하고 있습니다.</p>
               </dd>
             </div>
             <div class="case_info_item">
               <dt>역할</dt>
               <dd>
-                <ul class="case_info_list"><li>기획: 인스타그램보다 유튜브를 쓰는 사람이 더 많다고 보고 유튜브 영상까지 저장하도록 확장</li><li>프론트엔드: Next.js App Router 모바일 웹, 메모와 후기, 태그, 카테고리를 함께 찾는 여러 키워드 검색, 카테고리 필터와 무한 스크롤, 홈 화면 추가(PWA)</li><li>서버와 배포: Supabase로 로그인, 데이터 저장, 썸네일 보관을 구성하고 Vercel로 배포</li><li>진행 방식: Claude Code로 개발하고, 스프린트마다 테스트 시나리오 문서를 써서 직접 확인</li></ul>
+                <ul class="case_info_list"><li>기획: 인스타그램보다 유튜브를 쓰는 사람이 더 많다고 보고 유튜브 영상까지 저장하도록 확장</li><li>프론트엔드: Next.js App Router 모바일 웹, 메모와 후기, 태그, 카테고리를 함께 찾는 여러 키워드 검색, 카테고리 필터와 무한 스크롤, 홈 화면 추가(PWA)</li><li>서버와 배포: Supabase로 로그인, 데이터 저장, 썸네일 보관을 구성하고 Vercel로 배포</li><li>AI 검색: 일반 가입자용 AI 검색의 개인정보 전송 범위, 선택 동의와 철회, 하루 사용량 제한 설계</li><li>회원탈퇴: 탈퇴 뒤에도 로그인 계정과 이메일이 남던 문제를 찾아 계정까지 삭제하고, 삭제 중 실패하면 지운 데이터를 모두 되돌려 일부만 지워진 채 끝나지 않게 처리</li><li>진행 방식: 코드 작성과 측정 작업은 Claude Code로 하고, 스프린트마다 테스트 시나리오 문서를 써서 직접 확인</li></ul>
               </dd>
             </div>
             <div class="case_info_item">
               <dt>기술</dt>
               <dd>
-                <p>Next.js 16, TypeScript, Tailwind CSS, Vercel, Claude Code</p><p class="case_info_sub">백엔드 (AI와 함께 구현): Next.js Server Actions, Supabase (PostgreSQL, Auth, Storage), Prisma</p>
+                <p>Next.js 16, TypeScript, Tailwind CSS, Vercel, Claude Code</p><p class="case_info_sub">백엔드 (AI와 함께 구현): Next.js Server Actions, Supabase (PostgreSQL, Auth, Storage), Prisma, Gemini 임베딩, pgvector</p>
               </dd>
             </div>
           </dl>
@@ -312,6 +320,8 @@
             <li><a href="#case-01"><span class="toc_head"><span class="toc_num">01</span><span class="toc_group">개발 환경</span></span><span class="toc_title">개발 DB와 운영 DB 나누기</span><span class="toc_result">개발 중 실수가 운영 데이터에 닿지 않게</span></a></li>
             <li><a href="#case-02"><span class="toc_head"><span class="toc_num">02</span><span class="toc_group">썸네일</span></span><span class="toc_title">썸네일 문제를 다시 정해 깨짐 막기</span><span class="toc_result">갱신 대신 깨짐 방어로</span></a></li>
             <li><a href="#case-03"><span class="toc_head"><span class="toc_num">03</span><span class="toc_group">조회 성능</span></span><span class="toc_title">조회 비용을 줄이기 전에 측정하기</span><span class="toc_result">측정해 보니 병목이 아니라 캐싱 0줄</span></a></li>
+            <li><a href="#case-04"><span class="toc_head"><span class="toc_num">04</span><span class="toc_group">검색</span></span><span class="toc_title">낱말이 달라도 뜻이 비슷한 게시물 찾기</span><span class="toc_result">질문 11개 중 7개에서 11개로</span></a></li>
+            <li><a href="#case-05"><span class="toc_head"><span class="toc_num">05</span><span class="toc_group">목록 로딩</span></span><span class="toc_title">스크롤 중 나가던 요청 줄이기</span><span class="toc_result">상세 화면 요청 125번에서 1번으로</span></a></li>
           </ol>
         </div>
       </nav>
@@ -334,7 +344,7 @@
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p>AI 도구와 함께 Docker로 로컬에 Supabase(DB, 로그인, 저장소)를 띄워 개발 DB를 나누고, 운영 값은 주석으로 남겼습니다. 로컬 주소는 <code>.env</code>에 두고, 운영 비밀번호는 로컬에 두지 않고 배포 환경(Vercel)에만 두는 원칙을 세웠습니다.</p>
+                <p>Docker로 로컬에 Supabase(DB, 로그인, 저장소)를 띄워 개발 DB를 나누고, 운영 값은 주석으로 남겼습니다. 로컬 주소는 <code>.env</code>에 두고, 운영 비밀번호는 로컬에 두지 않고 배포 환경(Vercel)에만 두는 원칙을 세웠습니다.</p>
               </div>
               <div class="case_field case_field--result" data-field="result">
                 <h3>결과</h3>
@@ -385,7 +395,7 @@ export default defineConfig({
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p>문제를 "깨짐 방어"로 다시 정했습니다. AI 도구와 함께, 저장할 때는 이미지를 저장소에 영구 보관하고 일시 실패는 최대 3번 다시 시도하며, 화면에서 깨지면 서버에서 다시 찾아 그 자리에서 바꿔 끼우게 했습니다.</p>
+                <p>문제를 "깨짐 방어"로 다시 정했습니다. 저장할 때는 이미지를 저장소에 영구 보관하고 일시 실패는 최대 3번 다시 시도하며, 화면에서 깨지면 서버에서 다시 찾아 그 자리에서 바꿔 끼우게 했습니다.</p>
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
@@ -451,7 +461,7 @@ export default defineConfig({
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p>AI 도구의 제안으로 캐싱을 만들기 전에 병목인지부터 측정했습니다. AI 도구로 테스트 데이터를 넣고 <code>EXPLAIN ANALYZE</code>로 기본 목록과 검색 쿼리 시간을 쟀습니다.</p>
+                <p>AI 도구의 제안으로 캐싱을 만들기 전에 병목인지부터 측정했습니다. 테스트 데이터를 넣고 <code>EXPLAIN ANALYZE</code>로 기본 목록과 검색 쿼리 시간을 쟀습니다.</p>
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
@@ -471,6 +481,97 @@ export default defineConfig({
                   <tbody>
                     <tr><th scope="row">기본 목록</th><td>0.4ms</td><td>18ms</td></tr>
                     <tr><th scope="row">검색</th><td>0.4ms</td><td>14ms</td></tr>
+                  </tbody>
+                </table>
+              </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" id="case-04" aria-labelledby="case-04-title">
+        <div class="container case_body">
+          <header class="case_head">
+            <p class="case_kicker"><span class="case_num">04</span> 검색</p>
+            <h2 id="case-04-title" class="case_title">낱말이 달라도 뜻이 비슷한 게시물 찾기</h2>
+          </header>
+          <div class="case_pane">
+            <div class="case_text">
+              <div class="case_field" data-field="problem">
+                <h3>문제</h3>
+                <p>저장한 글에 없는 낱말로 찾으면 결과가 하나도 나오지 않았습니다. "바닷물 찜질", "부산 고깃집"처럼 찾는 사람이 떠올린 말과 게시물에 적힌 말이 다르면 원하는 게시물이 있어도 찾지 못했습니다.</p>
+              </div>
+              <div class="case_field" data-field="cause">
+                <h3>원인</h3>
+                <p>기존 검색은 검색어의 낱말이 저장한 글에 모두 들어 있어야 결과로 보여 주는 방식이라, 뜻이 같아도 쓴 낱말이 다르면 놓쳤습니다.</p>
+              </div>
+              <div class="case_field" data-field="solution">
+                <h3>해결</h3>
+                <p>게시물 글을 Gemini 임베딩으로 뜻을 담은 숫자 목록(벡터)으로 바꿔 pgvector에 저장하고, 검색어와 뜻이 가까운 게시물을 찾는 벡터 검색을 더했습니다. 결과는 키워드 검색 결과를 먼저 보여 주고, 그 뒤에 벡터 검색 결과를 이어 붙였습니다. 이 검색으로 찾은 게시물을 근거로 질문에 답하는 AI 답변(RAG)도 만들었습니다.</p>
+              </div>
+              <div class="case_field" data-field="verification">
+                <h3>확인한 방법</h3>
+                <p>제가 저장한 게시물로 테스트 질문 11개를 만들고 질문마다 정답 게시물을 정했습니다. 같은 카테고리 안에서 세 검색 방식을 비교해, 정답이 상위 5개 안에 드는지와 1위인지 확인했습니다.</p>
+              </div>
+              <div class="case_field case_field--result" data-field="result">
+                <h3>결과</h3>
+                <p>상위 5개 안에 정답이 나온 질문은 키워드 검색 7개, 벡터 검색 11개였습니다. 두 검색을 합친 결과, 11개 질문 모두에서 정답이 1위였습니다. 다만 벡터 검색은 상위 5개 안에 정답이 아닌 게시물도 많이 함께 나와, 이 부분은 더 다듬어야 합니다.</p>
+              </div>
+            </div>
+          </div>
+          <div class="case_evidence" aria-label="근거 자료">
+              <div class="ev_panel">
+                <table class="case_steps">
+                  <caption>질문 11개 측정 결과</caption>
+                  <thead><tr><th scope="col">방식</th><th scope="col">상위 5개 안에 정답</th><th scope="col">정답이 1위</th></tr></thead>
+                  <tbody>
+              <tr><th scope="row">키워드 검색</th><td>7개</td><td>7개</td></tr>
+              <tr><th scope="row">벡터 검색</th><td>11개</td><td>11개</td></tr>
+              <tr><th scope="row">두 검색 합침</th><td>11개</td><td>11개</td></tr>
+                  </tbody>
+                </table>
+              </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" id="case-05" aria-labelledby="case-05-title">
+        <div class="container case_body">
+          <header class="case_head">
+            <p class="case_kicker"><span class="case_num">05</span> 목록 로딩</p>
+            <h2 id="case-05-title" class="case_title">스크롤 중 나가던 요청 줄이기</h2>
+          </header>
+          <div class="case_pane">
+            <div class="case_text">
+              <div class="case_field" data-field="problem">
+                <h3>문제</h3>
+                <p>홈 화면을 빠르게 스크롤하면 카드는 먼저 보이는데 썸네일이 늦게 떴습니다.</p>
+              </div>
+              <div class="case_field" data-field="cause">
+                <h3>원인</h3>
+                <p>처음에는 썸네일 주소 누락을 의심했습니다. 로컬에서는 2,826개 중 2,419개의 주소가 비어 있었지만, 운영에서는 195개 모두 주소가 있어 이 가설을 제외했습니다. 운영 사이트에서 카드 30개를 불러오는 동안, 카드를 누르지 않았는데도 상세 화면 요청이 125번 나갔습니다. 이 요청은 카드 링크가 화면에 들어올 때 Next.js <code>Link</code>가 상세 화면을 미리 받는 prefetch 동작으로 보았습니다.</p>
+              </div>
+              <div class="case_field" data-field="solution">
+                <h3>해결</h3>
+                <p>카드 <code>Link</code>의 prefetch를 끄고(<code>prefetch={false}</code>), 다음 목록은 목록 끝이 보이기 800px 전부터 불러오게 했습니다. 새로 저장하는 썸네일은 브라우저 보관 기간을 1시간에서 1년으로 늘렸습니다.</p>
+              </div>
+              <div class="case_field" data-field="verification">
+                <h3>확인한 방법</h3>
+                <p>운영 사이트에서 같은 계정으로 500px씩 40번, 0.35초 간격으로 스크롤하며 Resource Timing API와 IntersectionObserver로 요청과 카드 수를 기록해 바꾸기 전후를 비교했습니다.</p>
+              </div>
+              <div class="case_field case_field--result" data-field="result">
+                <h3>결과</h3>
+                <p>상세 화면 요청은 125번에서 1번으로 줄고, 같은 스크롤에서 불러온 카드는 30개에서 169개로 늘었습니다. prefetch 설정과 목록을 불러오는 시점을 함께 바꿔 두 변경의 효과를 따로 측정하지 못했습니다. 썸네일 로딩 시간은 변경 전후 브라우저 캐시 상태가 달라 비교하지 못했습니다.</p>
+              </div>
+            </div>
+          </div>
+          <div class="case_evidence" aria-label="근거 자료">
+              <div class="ev_panel">
+                <table class="case_steps">
+                  <caption>운영 사이트 같은 스크롤 측정</caption>
+                  <thead><tr><th scope="col">항목</th><th scope="col">바꾸기 전</th><th scope="col">바꾼 뒤</th></tr></thead>
+                  <tbody>
+              <tr><th scope="row">상세 화면 요청</th><td>125번</td><td>1번</td></tr>
+              <tr><th scope="row">불러온 카드</th><td>30개</td><td>169개</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -540,7 +641,7 @@ export default defineConfig({
               </p>
               <p class="paragraph">
                 <span class="cate">Frontend Boot Camp</span>
-                <span class="content">2021 04 - 2021 09</span>
+                <span class="content">2021 04 - 2021 10</span>
               </p>
             </div>
           </div>
