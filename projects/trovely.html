@@ -304,7 +304,7 @@
             <div class="case_info_item">
               <dt>기술</dt>
               <dd>
-                <p>Next.js 16, TypeScript, Tailwind CSS, Vercel, Claude Code</p><p class="case_info_sub">백엔드 (AI와 함께 구현): Next.js Server Actions, Supabase (PostgreSQL, Auth, Storage), Prisma, Gemini 임베딩, pgvector</p>
+                <p>Next.js 16, TypeScript, Tailwind CSS, Vercel, Claude Code</p><p class="case_info_sub">백엔드: Next.js Server Actions, Supabase (PostgreSQL, Auth, Storage), Prisma, Gemini 임베딩, pgvector</p>
               </dd>
             </div>
           </dl>
@@ -318,8 +318,8 @@
           <h2 id="case-toc-title" class="case_toc_title">Trovely 주요 개선 사례</h2>
           <ol class="toc_list">
             <li><a href="#case-01"><span class="toc_head"><span class="toc_num">01</span><span class="toc_group">개발 환경</span></span><span class="toc_title">개발 DB와 운영 DB 나누기</span><span class="toc_result">개발 중 실수가 운영 데이터에 닿지 않게</span></a></li>
-            <li><a href="#case-02"><span class="toc_head"><span class="toc_num">02</span><span class="toc_group">썸네일</span></span><span class="toc_title">썸네일 문제를 다시 정해 깨짐 막기</span><span class="toc_result">갱신 대신 깨짐 방어로</span></a></li>
-            <li><a href="#case-03"><span class="toc_head"><span class="toc_num">03</span><span class="toc_group">조회 성능</span></span><span class="toc_title">조회 비용을 줄이기 전에 측정하기</span><span class="toc_result">측정해 보니 병목이 아니라 캐싱 0줄</span></a></li>
+            <li><a href="#case-02"><span class="toc_head"><span class="toc_num">02</span><span class="toc_group">썸네일</span></span><span class="toc_title">썸네일이 깨지지 않게 보관하고 되살리기</span><span class="toc_result">갱신보다 깨진 썸네일 복구가 먼저</span></a></li>
+            <li><a href="#case-03"><span class="toc_head"><span class="toc_num">03</span><span class="toc_group">조회 성능</span></span><span class="toc_title">조회 비용을 줄이기 전에 측정하기</span><span class="toc_result">측정해 보니 병목이 아니어서 캐싱 0줄</span></a></li>
             <li><a href="#case-04"><span class="toc_head"><span class="toc_num">04</span><span class="toc_group">검색</span></span><span class="toc_title">낱말이 달라도 뜻이 비슷한 게시물 찾기</span><span class="toc_result">질문 11개 중 7개에서 11개로</span></a></li>
             <li><a href="#case-05"><span class="toc_head"><span class="toc_num">05</span><span class="toc_group">목록 로딩</span></span><span class="toc_title">스크롤 중 나가던 요청 줄이기</span><span class="toc_result">상세 화면 요청 125번에서 1번으로</span></a></li>
           </ol>
@@ -381,7 +381,7 @@ export default defineConfig({
         <div class="container case_body">
           <header class="case_head">
             <p class="case_kicker"><span class="case_num">02</span> 썸네일</p>
-            <h2 id="case-02-title" class="case_title">썸네일 문제를 다시 정해 깨짐 막기</h2>
+            <h2 id="case-02-title" class="case_title">썸네일이 깨지지 않게 보관하고 되살리기</h2>
           </header>
           <div class="case_pane">
             <div class="case_text">
@@ -391,15 +391,15 @@ export default defineConfig({
               </div>
               <div class="case_field" data-field="cause">
                 <h3>원인</h3>
-                <p>Trovely는 내가 모은 것을 다시 보는 도구라서, 게시자의 변경을 따라가는 것보다 저장한 썸네일이 만료나 삭제로 안 보이는 것이 사용자가 실제로 겪는 불편이라고 판단했습니다.</p>
+                <p>Trovely는 제가 모은 게시물을 다시 보는 도구입니다. 그래서 게시자가 썸네일을 바꾸는 일보다, 저장한 썸네일이 만료나 삭제로 보이지 않는 일이 사용자가 실제로 겪는 불편이라고 판단했습니다.</p>
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p>문제를 "깨짐 방어"로 다시 정했습니다. 저장할 때는 이미지를 저장소에 영구 보관하고 일시 실패는 최대 3번 다시 시도하며, 화면에서 깨지면 서버에서 다시 찾아 그 자리에서 바꿔 끼우게 했습니다.</p>
+                <p>그래서 바뀐 썸네일을 따라가는 대신, 저장한 썸네일이 깨지지 않게 하고 깨지면 되살리는 일을 먼저 하기로 했습니다. 저장할 때는 이미지를 저장소에 영구 보관하고 일시 실패는 최대 3번 다시 시도하며, 화면에서 깨지면 서버에서 다시 찾아 새 이미지로 바꾸게 했습니다.</p>
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
-                <p>서버에서 그린 이미지가 화면 연결 전에 실패하면 깨짐을 놓쳐 "가끔만 동작"하던 문제를 찾았습니다. 화면이 뜬 뒤 이미 깨진 이미지인지 한 번 더 확인하게 고쳤습니다.</p>
+                <p>서버가 먼저 그린 이미지가 화면이 동작하기 전에 불러오기에 실패하면 깨진 것을 알아채지 못해, 복구가 가끔만 되던 문제를 찾았습니다. 화면이 뜬 뒤 이미 깨진 이미지인지 한 번 더 확인하게 고쳤습니다.</p>
               </div>
               <div class="case_field case_field--result" data-field="result">
                 <h3>결과</h3>
