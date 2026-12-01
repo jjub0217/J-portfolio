@@ -3,9 +3,9 @@ const { test, expect } = require('@playwright/test');
 // Trovely, Wavve, jjub-headless-ui, claude-code-skills 상세 페이지: Cuddle, 글모험과 같은 틀
 const PAGES = [
   {
-    url: '/projects/trovely.html', card: 'Trovely', cases: 3,
+    url: '/projects/trovely.html', card: 'Trovely', cases: 5,
     links: { 'Live ↗': 'https://trovely.vercel.app', 'GitHub ↗': 'https://github.com/jjub0217/trovely' },
-    facts: ['.env.local', '최대 3번', '0.4ms', '18ms', '14ms', '캐싱 코드 0줄', 'AI 도구의 제안으로'],
+    facts: ['.env.local', '최대 3번', '0.4ms', '18ms', '14ms', '캐싱 코드 0줄', 'AI 도구의 제안으로', 'pgvector', '125번에서 1번', '30개에서 169개'],
   },
   {
     url: '/projects/wavve.html', card: 'Wavve', cases: 2,

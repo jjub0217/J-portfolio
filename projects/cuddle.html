@@ -9,6 +9,14 @@
       content="반려동물 중고거래 서비스 Cuddle Market에서 문제를 찾고 판단해 고친 사례 6가지"
     />
     <link rel="canonical" href="https://jjub0217.github.io/J-portfolio/projects/cuddle.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="강주현의 포트폴리오" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="Cuddle Market 사례 | 강주현 포트폴리오" />
+    <meta property="og:description" content="반려동물 중고거래 서비스 Cuddle Market에서 문제를 찾고 판단해 고친 사례 6가지" />
+    <meta property="og:url" content="https://jjub0217.github.io/J-portfolio/projects/cuddle.html" />
+    <meta property="og:image" content="https://jjub0217.github.io/J-portfolio/assets/images/og-image.jpg" />
+    <meta property="og:image:alt" content="포트폴리오 미리보기 이미지" />
     <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon" sizes="16x16" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <link rel="stylesheet" href="../assets/css/case-study.css" />
@@ -295,7 +303,7 @@
                 <ul class="case_info_list">
                   <li>V1 (Vite, 2025.08 ~ 2026.01): 중간에 프론트엔드 팀장을 맡아 커밋과 PR 규칙, 코드 리뷰 방식을 팀과 함께 정함. 팀원이 떠난 뒤 혼자 완성해 배포</li>
                   <li>V2 (Next.js + Expo, 2026.02 ~ 2026.09): Next.js App Router로 옮겨 배포하고 운영. 관리자 화면, 서버 감시 장치, Android 앱, 웹과 앱의 공통 패키지, CI를 만듦</li>
-                  <li>백엔드: 현직 백엔드 개발자가 만든 서버 기본 구조 위에 AI 도구와 함께 지도 장소 <abbr title="Application Programming Interface">API</abbr>, 로그인, 상품, 알림, 채팅 기능을 더함</li>
+                  <li>백엔드: 현직 백엔드 개발자가 만든 서버 기본 구조 위에 지도 장소 <abbr title="Application Programming Interface">API</abbr>, 로그인, 상품, 알림, 채팅 기능을 더함</li><li>구현 방식: 혼자 맡은 뒤의 코드 구현은 AI 도구와 함께</li>
                 </ul>
               </dd>
             </div>
@@ -353,7 +361,7 @@
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
-                <p><span class="case_ai">AI 도구로 수정안을 만들고,</span> 시도할 때마다 Lighthouse와 DebugBear로 다시 측정해 채택할지 되돌릴지 정했습니다. 바꾸기 전과 후의 첫 HTML에서 이미지 태그 수도 셌습니다(0개에서 22개).</p>
+                <p>시도할 때마다 Lighthouse와 DebugBear로 다시 측정해 채택할지 되돌릴지 정했습니다. 바꾸기 전과 후의 첫 HTML에서 이미지 태그 수도 셌습니다(0개에서 22개).</p>
               </div>
               <div class="case_field case_field--result" data-field="result">
                 <h3>결과</h3>
@@ -406,7 +414,7 @@
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p><span class="case_ai">AI 도구와 함께</span> 화면을 설정 파일로 정의하는 공통 테이블과 커스텀 훅(<code>useAdminTable</code>)을 만들어 8개 화면을 하나의 구조로 묶었습니다. 열은 글자, 숫자, 금액, 배지, 날짜, 이미지 6종으로 나눴고, 새 화면은 설정 파일 하나와 짧은 페이지 코드로 만듭니다.</p>
+                <p>화면을 설정 파일로 정의하는 공통 테이블과 커스텀 훅(<code>useAdminTable</code>)을 만들어 8개 화면을 하나의 구조로 묶었습니다. 열은 글자, 숫자, 금액, 배지, 날짜, 이미지 6종으로 나눴고, 새 화면은 설정 파일 하나와 짧은 페이지 코드로 만듭니다.</p>
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
@@ -478,7 +486,7 @@ export default function AdminProductsPage() {
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p>실제 버그, 명백한 성능 문제, Next.js와 React에서 피해야 할 작성 방식만 보게 지시문을 좁히고, 문제가 없으면 짧게 끝내게 했습니다<span class="case_ai">(지시문은 AI 도구와 함께 고침)</span>.</p>
+                <p>실제 버그, 명백한 성능 문제, Next.js와 React에서 피해야 할 작성 방식만 보게 지시문을 좁히고, 문제가 없으면 짧게 끝내게 했습니다.</p>
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
@@ -525,7 +533,7 @@ export default function AdminProductsPage() {
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p>PR마다 공통 패키지, 앱, 웹 세 작업이 나란히 타입 검사, 린트, 테스트, 빌드를 돌게 했습니다<span class="case_ai">(설정은 AI 도구와 함께 작성)</span>. 한 작업에서 순서대로 돌리면 앞이 깨질 때 뒤를 못 보고 시간도 셋의 합이 되기 때문입니다. 문서만 바뀐 PR은 검사를 건너뛰게 했습니다.</p>
+                <p>PR마다 공통 패키지, 앱, 웹 세 작업이 나란히 타입 검사, 린트, 테스트, 빌드를 돌게 했습니다. 한 작업에서 순서대로 돌리면 앞이 깨질 때 뒤를 못 보고 시간도 셋의 합이 되기 때문입니다. 문서만 바뀐 PR은 검사를 건너뛰게 했습니다.</p>
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
@@ -575,7 +583,7 @@ export default function AdminProductsPage() {
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p><span class="case_ai">AI 도구와 함께</span> 다시 연결될 때 보던 채팅방을 다시 구독하도록 앱과 웹을 고치고, 연결이 끊기는 것을 받아 상태에 반영했습니다. 실시간 메시지는 방이 바뀔 때만 비우게 했습니다.</p>
+                <p>다시 연결될 때 보던 채팅방을 다시 구독하도록 앱과 웹을 고치고, 연결이 끊기는 것을 받아 상태에 반영했습니다. 실시간 메시지는 방이 바뀔 때만 비우게 했습니다.</p>
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
@@ -638,7 +646,7 @@ export default function AdminProductsPage() {
               </div>
               <div class="case_field" data-field="solution">
                 <h3>해결</h3>
-                <p>판매자가 그 상품으로 채팅한 상대 중 한 명을 골라 예약하면, 예약자만 채팅방에서 결제하도록 <span class="case_ai">서버와 웹을 AI 도구와 함께 만들었습니다</span>(토스페이먼츠 테스트 모드). 결제 금액은 브라우저가 보낸 값을 믿지 않고 서버가 저장한 금액, 지금 상품 가격과 대조합니다. 주문마다 같은 멱등키(같은 요청이 두 번 와도 한 번만 처리하게 하는 표시)를 붙이고 주문을 잠가 두 번 승인되지 않게 했습니다.</p>
+                <p>판매자가 그 상품으로 채팅한 상대 중 한 명을 골라 예약하면, 예약자만 채팅방에서 결제하도록 서버와 웹을 만들었습니다(토스페이먼츠 테스트 모드). 결제 금액은 브라우저가 보낸 값을 믿지 않고 서버가 저장한 금액, 지금 상품 가격과 대조합니다. 주문마다 같은 멱등키(같은 요청이 두 번 와도 한 번만 처리하게 하는 표시)를 붙이고 주문을 잠가 두 번 승인되지 않게 했습니다.</p>
               </div>
               <div class="case_field" data-field="verification">
                 <h3>확인한 방법</h3>
@@ -735,7 +743,7 @@ export default function AdminProductsPage() {
               </p>
               <p class="paragraph">
                 <span class="cate">Frontend Boot Camp</span>
-                <span class="content">2021 04 - 2021 09</span>
+                <span class="content">2021 04 - 2021 10</span>
               </p>
             </div>
           </div>

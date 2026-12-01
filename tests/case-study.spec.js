@@ -168,9 +168,11 @@ test('case02-numbers: 사례 02 숫자와 그림', async ({ page }) => {
   await expect.poll(() => img.evaluate((el) => el.naturalWidth)).toBeGreaterThan(0);
 });
 
-test('ai-label: 사례 6개 모두 AI 도구 표시', async ({ page }) => {
+// AI 도구 범위는 역할 목록에 한 번만 밝히고 사례마다 반복하지 않는다 (2026-11-30 표기 규칙)
+test('ai-label: AI 도구 범위는 역할에 한 번, 사례에는 반복하지 않음', async ({ page }) => {
   await page.goto(URL);
-  for (const n of [1, 2, 3, 4, 5, 6]) await expect(page.locator(`#case-0${n} .case_ai`)).toHaveCount(1);
+  await expect(page.locator('.case_info_list')).toContainText('혼자 맡은 뒤의 코드 구현은 AI 도구와 함께');
+  for (const n of [1, 2, 3, 4, 5, 6]) await expect(page.locator(`#case-0${n} .case_ai`)).toHaveCount(0);
 });
 
 test('fields-filled: 사례 6개의 다섯 칸이 모두 채워져 있다', async ({ page }) => {
