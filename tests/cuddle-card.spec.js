@@ -50,7 +50,7 @@ test('keyboard-reaches-both: Tab으로 카드 다음 배지, Enter로 데모가 
 });
 
 for (const w of [1400, 990, 375]) {
-  test(`card-layout-unchanged: 카드 6개와 배지 위치가 그대로 @ ${w}px`, async ({ page }) => {
+  test(`card-layout-unchanged: 카드 7개와 배지 위치가 그대로 @ ${w}px`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: 900 });
     await page.goto('/');
     await page.waitForTimeout(800);
